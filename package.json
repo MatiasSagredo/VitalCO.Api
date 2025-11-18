@@ -1,0 +1,11 @@
+{
+  "name": "vitalco-api",
+  "version": "0.1.0",
+  "description": "Api de mierda",
+  "main": "dist/index.js",
+  "packageManager": "pnpm@10.22.0",
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}
